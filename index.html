@@ -1,0 +1,415 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no">
+    <title>LG유플러스 종로직영점 - 최고의 혜택과 맞춤 상담</title>
+    <!-- Tailwind CSS CDN -->
+    <script src="https://cdn.tailwindcss.com"></script>
+    <!-- Tailwind Custom Configuration -->
+    <script>
+        tailwind.config = {
+            theme: {
+                extend: {
+                    colors: {
+                        uplus: {
+                            pink: '#E6007E',
+                            dark: '#1F1F1F',
+                            lightgray: '#F4F4F4',
+                            magenta: '#C40062'
+                        }
+                    }
+                }
+            }
+        }
+    </script>
+    <!-- Font Awesome Icons -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <!-- Google Fonts (Noto Sans KR) -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Noto+Sans+KR:wght@300;400;500;700;900&display=swap" rel="stylesheet">
+    <style>
+        body {
+            font-family: 'Noto Sans KR', sans-serif;
+            -webkit-tap-highlight-color: transparent;
+        }
+        /* 매끄러운 스크롤 효과 */
+        html {
+            scroll-behavior: smooth;
+        }
+    </style>
+</head>
+<body class="bg-gray-50 text-gray-800 pb-24">
+
+    <!-- 1. 헤더 (고정형) -->
+    <header class="sticky top-0 z-50 bg-white/95 backdrop-blur-md border-b border-gray-100 shadow-sm">
+        <div class="max-w-md mx-auto px-4 py-3.5 flex items-center justify-between">
+            <div class="flex items-center space-x-2">
+                <!-- 유플러스 심볼 마크 형상화 (SVG) -->
+                <svg class="w-6 h-6 text-uplus-pink" viewBox="0 0 100 100" fill="currentColor">
+                    <circle cx="50" cy="50" r="40" stroke="currentColor" stroke-width="8" fill="none"/>
+                    <circle cx="50" cy="50" r="18" fill="currentColor"/>
+                </svg>
+                <span class="font-extrabold text-lg tracking-tight text-uplus-dark">LGU<span class="text-uplus-pink">+</span> 종로직영점</span>
+            </div>
+            <div class="flex items-center space-x-3">
+                <a href="tel:070-4038-3019" class="text-uplus-pink hover:text-uplus-magenta transition-colors">
+                    <i class="fa-solid fa-phone text-lg animate-pulse"></i>
+                </a>
+                <span class="inline-flex items-center px-2.5 py-0.5 rounded-full text-xs font-bold bg-green-100 text-green-800">
+                    <span class="w-1.5 h-1.5 mr-1.5 bg-green-500 rounded-full animate-ping"></span>상담가능
+                </span>
+            </div>
+        </div>
+    </header>
+
+    <!-- 모바일 뷰 전용 컨테이너 -->
+    <main class="max-w-md mx-auto bg-white min-h-screen shadow-lg">
+
+        <!-- 2. 메인 비주얼 히어로 영역 -->
+        <section class="relative bg-gradient-to-br from-uplus-dark to-gray-900 text-white overflow-hidden py-16 px-6">
+            <!-- 배경 데코레이션 원 -->
+            <div class="absolute -top-10 -right-10 w-40 h-40 bg-uplus-pink/20 rounded-full blur-2xl"></div>
+            <div class="absolute -bottom-20 -left-10 w-52 h-52 bg-uplus-pink/10 rounded-full blur-3xl"></div>
+
+            <div class="relative z-10 space-y-4">
+                <span class="inline-block bg-uplus-pink text-white text-xs font-bold px-3 py-1 rounded-full uppercase tracking-wider">JONGNO DIRECT STORE</span>
+                <h1 class="text-3xl font-extrabold leading-tight tracking-tight">
+                    종로에서 <span class="text-uplus-pink">가장 친절한</span><br>
+                    U+ 프리미엄 직영 매장
+                </h1>
+                <p class="text-sm text-gray-300 font-light leading-relaxed">
+                    본사 직영이라 더 신뢰할 수 있는 1:1 맞춤 설계!<br>
+                    기기변경부터 숨겨진 가계 통신비 절감까지 완벽하게 해결해 드립니다.
+                </p>
+                
+                <div class="pt-4 flex flex-col sm:flex-row gap-2">
+                    <a href="#booking-form" class="w-full text-center bg-uplus-pink hover:bg-uplus-magenta text-white py-3 rounded-xl font-bold text-sm shadow-lg shadow-uplus-pink/30 transition-all duration-300 transform active:scale-95">
+                        <i class="fa-regular fa-calendar-check mr-2"></i>모바일 상담 / 간편예약 신청
+                    </a>
+                </div>
+            </div>
+        </section>
+
+        <!-- 3. 종로직영점만의 5대 핵심 혜택 -->
+        <section class="py-12 px-5 bg-white">
+            <div class="text-center mb-8">
+                <p class="text-xs font-bold text-uplus-pink mb-1">JONGNO ONLY BENEFIT</p>
+                <h2 class="text-2xl font-bold text-uplus-dark">왜 종로직영점 일까요?</h2>
+                <div class="w-8 h-1 bg-uplus-pink mx-auto mt-3 rounded-full"></div>
+            </div>
+
+            <div class="space-y-4">
+                <!-- 혜택 카드 1 -->
+                <div class="flex items-start p-4 bg-gray-50 rounded-2xl border border-gray-100 transition-transform duration-200 active:scale-98">
+                    <div class="flex-shrink-0 bg-pink-50 p-3 rounded-xl text-uplus-pink mr-4">
+                        <i class="fa-solid fa-gift text-xl"></i>
+                    </div>
+                    <div>
+                        <h3 class="font-bold text-base text-gray-900">종로 단독 프리미엄 사은품 패키지</h3>
+                        <p class="text-xs text-gray-500 mt-1 leading-relaxed">개통하시는 모든 고객님께 보조배터리, 고속 충전기, 케이스, 필름 등 일체형 풀 패키지를 무상 지원합니다.</p>
+                    </div>
+                </div>
+
+                <!-- 혜택 카드 2 -->
+                <div class="flex items-start p-4 bg-gray-50 rounded-2xl border border-gray-100 transition-transform duration-200 active:scale-98">
+                    <div class="flex-shrink-0 bg-pink-50 p-3 rounded-xl text-uplus-pink mr-4">
+                        <i class="fa-solid fa-percent text-xl"></i>
+                    </div>
+                    <div>
+                        <h3 class="font-bold text-base text-gray-900">가계통신비 반값 맞춤 컨설팅</h3>
+                        <p class="text-xs text-gray-500 mt-1 leading-relaxed">사용 패턴을 분석하여 꼭 필요한 무제한 요금제와 최적의 가족 결합 할인을 1:1 맞춤형으로 매칭해 드립니다.</p>
+                    </div>
+                </div>
+
+                <!-- 혜택 카드 3 -->
+                <div class="flex items-start p-4 bg-gray-50 rounded-2xl border border-gray-100 transition-transform duration-200 active:scale-98">
+                    <div class="flex-shrink-0 bg-pink-50 p-3 rounded-xl text-uplus-pink mr-4">
+                        <i class="fa-solid fa-shield-halved text-xl"></i>
+                    </div>
+                    <div>
+                        <h3 class="font-bold text-base text-gray-900">제휴카드 제로(0원) 플랜</h3>
+                        <p class="text-xs text-gray-500 mt-1 leading-relaxed">복잡한 카드 조건은 그만! 전월 실적 대비 가장 유용한 제휴 제도를 조합하여 단말기 값을 최대 0원까지 낮춰 드립니다.</p>
+                    </div>
+                </div>
+
+                <!-- 혜택 카드 4 -->
+                <div class="flex items-start p-4 bg-gray-50 rounded-2xl border border-gray-100 transition-transform duration-200 active:scale-98">
+                    <div class="flex-shrink-0 bg-pink-50 p-3 rounded-xl text-uplus-pink mr-4">
+                        <i class="fa-solid fa-arrows-spin text-xl"></i>
+                    </div>
+                    <div>
+                        <h3 class="font-bold text-base text-gray-900">기존 폰 최고가 즉시 보상</h3>
+                        <p class="text-xs text-gray-500 mt-1 leading-relaxed">사용하시던 기존 스마트폰을 전문 감정 시스템을 통해 전국 최고가 수준으로 현장에서 즉시 감정 및 보상 처리해 드립니다.</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- 4. 최신 스마트폰 라인업 & 즉시 구매 혜택 -->
+        <section class="py-12 px-5 bg-gradient-to-b from-gray-50 to-white">
+            <div class="text-center mb-8">
+                <p class="text-xs font-bold text-uplus-pink mb-1">HOT HOT LINEUP</p>
+                <h2 class="text-2xl font-bold text-uplus-dark">화제의 추천 스마트폰</h2>
+                <p class="text-xs text-gray-500 mt-2">지금 종로직영점에서 특별 혜택으로 만나보세요</p>
+            </div>
+
+            <div class="grid grid-cols-2 gap-4">
+                <!-- 기기 1 -->
+                <div class="bg-white rounded-2xl border border-gray-100 overflow-hidden shadow-sm flex flex-col">
+                    <div class="bg-gray-100 p-6 flex justify-center items-center relative min-h-[140px]">
+                        <!-- SVG로 디테일한 폰 실루엣 구현 -->
+                        <svg class="w-20 h-28 text-gray-700" viewBox="0 0 100 160" fill="none" xmlns="http://www.w3.org/2000/svg">
+                            <rect x="5" y="5" width="90" height="150" rx="14" fill="#E2E8F0" stroke="#94A3B8" stroke-width="4"/>
+                            <rect x="10" y="10" width="80" height="140" rx="10" fill="#1E293B"/>
+                            <!-- 카메라 렌즈 디자인 -->
+                            <circle cx="28" cy="24" r="8" fill="#475569"/>
+                            <circle cx="28" cy="42" r="8" fill="#475569"/>
+                            <circle cx="28" cy="60" r="8" fill="#475569"/>
+                            <circle cx="28" cy="24" r="3" fill="#0F172A"/>
+                            <circle cx="28" cy="42" r="3" fill="#0F172A"/>
+                            <circle cx="28" cy="60" r="3" fill="#0F172A"/>
+                        </svg>
+                        <span class="absolute top-2 left-2 bg-uplus-pink text-white text-[9px] font-bold px-2 py-0.5 rounded-full">인기 최고</span>
+                    </div>
+                    <div class="p-4 flex-grow flex flex-col justify-between">
+                        <div>
+                            <h3 class="font-extrabold text-sm text-gray-900 leading-tight">갤럭시 S26 Ultra</h3>
+                            <p class="text-[11px] text-gray-500 mt-1">U+ AI 라이프 역대급 탑재</p>
+                        </div>
+                        <div class="mt-4 border-t border-gray-100 pt-2">
+                            <span class="text-[10px] text-gray-400 block line-through">출고가 1,698,400원</span>
+                            <span class="text-xs text-uplus-pink font-bold">최대 할인 상담 가능</span>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- 기기 2 -->
+                <div class="bg-white rounded-2xl border border-gray-100 overflow-hidden shadow-sm flex flex-col">
+                    <div class="bg-gray-100 p-6 flex justify-center items-center relative min-h-[140px]">
+                        <!-- SVG로 아이폰 스타일 실루엣 구현 -->
+                        <svg class="w-20 h-28 text-gray-700" viewBox="0 0 100 160" fill="none" xmlns="http://www.w3.org/2000/svg">
+                            <rect x="5" y="5" width="90" height="150" rx="16" fill="#1E293B" stroke="#475569" stroke-width="4"/>
+                            <rect x="8" y="8" width="84" height="144" rx="13" fill="#0F172A"/>
+                            <!-- 다이내믹 아일랜드 -->
+                            <rect x="35" y="14" width="30" height="7" rx="3.5" fill="#334155"/>
+                            <!-- 후면 디자인 간접 노출 -->
+                            <circle cx="50" cy="50" r="10" fill="#334155" fill-opacity="0.2"/>
+                        </svg>
+                        <span class="absolute top-2 left-2 bg-uplus-dark text-white text-[9px] font-bold px-2 py-0.5 rounded-full">품절 임박</span>
+                    </div>
+                    <div class="p-4 flex-grow flex flex-col justify-between">
+                        <div>
+                            <h3 class="font-extrabold text-sm text-gray-900 leading-tight">iPhone 17 Pro</h3>
+                            <p class="text-[11px] text-gray-500 mt-1">감성과 기술의 혁신 조화</p>
+                        </div>
+                        <div class="mt-4 border-t border-gray-100 pt-2">
+                            <span class="text-[10px] text-gray-400 block line-through">출고가 1,550,000원</span>
+                            <span class="text-xs text-uplus-pink font-bold">공시지원금 상향 적용</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- 홈인터넷 & TV 동시 개통 추가 혜택 배너 -->
+            <div class="mt-6 bg-gradient-to-r from-uplus-pink to-uplus-magenta rounded-2xl p-4 text-white shadow-md">
+                <div class="flex justify-between items-center">
+                    <div>
+                        <span class="bg-white/20 text-[10px] font-bold px-2 py-0.5 rounded-full uppercase">Bundle Event</span>
+                        <h4 class="font-bold text-sm mt-1.5">[인터넷 + TV + 모바일] 동시 지원</h4>
+                        <p class="text-[11px] text-pink-100 mt-0.5">최대 47만원 상품권 증정 또는 고화질 스마트 TV 증정</p>
+                    </div>
+                    <div class="text-2xl text-white opacity-85">
+                        <i class="fa-solid fa-tv"></i>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- 5. 간편 비대면 상담 예약 채널 바로가기 -->
+        <section id="booking-form" class="py-12 px-5 bg-uplus-dark text-white text-center">
+            <span class="inline-block bg-uplus-pink text-white text-[10px] font-bold px-3 py-1 rounded-full mb-2">QUICK BOOKING</span>
+            <h2 class="text-2xl font-bold">간편 비대면 상담 예약</h2>
+            <p class="text-xs text-gray-400 mt-2 mb-6">개인정보 입력 없이 1초 만에 편리하게 문의하세요.</p>
+
+            <!-- 즉시 연결 모바일 메신저 섹션 -->
+            <div class="bg-gray-800/60 p-5 rounded-2xl border border-gray-700/80">
+                <p class="text-xs text-gray-300 mb-4 leading-relaxed">
+                    원하시는 상담 채널을 터치하시면 정태웅 점장과 즉시 연결됩니다.
+                </p>
+                <div class="grid grid-cols-2 gap-3">
+                    <a href="https://open.kakao.com/o/poRIfQwi" target="_blank" class="flex items-center justify-center space-x-2 bg-[#FEE500] hover:bg-[#FEE500]/90 text-[#191919] py-3.5 rounded-xl font-bold text-xs shadow-lg transition-all transform active:scale-95">
+                        <i class="fa-solid fa-comment text-base"></i>
+                        <span>카카오톡 오픈챗</span>
+                    </a>
+                    <a href="https://talk.naver.com/profile/wc053a" target="_blank" class="flex items-center justify-center space-x-2 bg-[#03C75A] hover:bg-[#03C75A]/90 text-white py-3.5 rounded-xl font-bold text-xs shadow-lg transition-all transform active:scale-95">
+                        <i class="fa-solid fa-comments text-base"></i>
+                        <span>네이버 톡톡</span>
+                    </a>
+                </div>
+            </div>
+        </section>
+
+        <!-- 6. 찾아오시는 길 & 매장 정보 -->
+        <section id="location-sec" class="py-12 px-5 bg-white">
+            <div class="text-center mb-8">
+                <p class="text-xs font-bold text-uplus-pink mb-1">STORE LOCATION</p>
+                <h2 class="text-2xl font-bold text-uplus-dark">오시는 길 & 매장 정보</h2>
+                <p class="text-xs text-gray-500 mt-2">지하철역과 매우 인접하여 찾아오시기 편합니다</p>
+            </div>
+
+            <!-- 카카오 맵 등 지도 연동을 위한 프리미엄형 약도 스타일 홀더 -->
+            <div class="relative w-full h-48 bg-gray-100 rounded-2xl overflow-hidden mb-6 border border-gray-200 shadow-inner flex flex-col justify-center items-center text-center p-4">
+                <div class="absolute inset-0 bg-cover bg-center opacity-30" style="background-image: url('https://images.unsplash.com/photo-1524661135-423995f22d0b?auto=format&fit=crop&w=600&q=80')"></div>
+                <!-- 지도 중앙 가이드 마커 -->
+                <div class="relative z-10 flex flex-col items-center">
+                    <div class="w-10 h-10 bg-uplus-pink text-white rounded-full flex items-center justify-center shadow-lg animate-bounce mb-2">
+                        <i class="fa-solid fa-location-dot text-lg"></i>
+                    </div>
+                    <p class="font-extrabold text-sm text-gray-900">LG유플러스 종로직영점</p>
+                    <p class="text-[11px] text-gray-600 mt-0.5 font-semibold">종로 117-1 1층 (맥도날드 바로 옆)</p>
+                    <p class="text-[10px] text-uplus-pink font-bold mt-0.5">종로3가역 1번출구 도보 50M 거리!</p>
+                    
+                    <div class="flex gap-2 mt-3">
+                        <a href="https://map.kakao.com" target="_blank" class="bg-yellow-400 text-yellow-950 font-bold text-[10px] px-3 py-1.5 rounded-lg flex items-center shadow">
+                            <i class="fa-solid fa-map mr-1"></i> 카카오맵 길찾기
+                        </a>
+                        <a href="https://map.naver.com" target="_blank" class="bg-green-500 text-white font-bold text-[10px] px-3 py-1.5 rounded-lg flex items-center shadow">
+                            <i class="fa-solid fa-map-location mr-1"></i> 네이버 지도보기
+                        </a>
+                    </div>
+                </div>
+            </div>
+
+            <!-- 매장 디테일 데이터 리스트 -->
+            <div class="space-y-3.5 border-t border-gray-100 pt-6 text-sm text-gray-700">
+                <div class="flex justify-between items-center py-1">
+                    <span class="font-bold text-gray-900 flex items-center"><i class="fa-regular fa-clock mr-2 text-uplus-pink text-base"></i>영업 시간</span>
+                    <span class="text-right text-xs">평일 09:30 ~ 20:00 / 주말 10:00 ~ 20:00</span>
+                </div>
+                <div class="flex justify-between items-center py-1">
+                    <span class="font-bold text-gray-900 flex items-center"><i class="fa-solid fa-phone mr-2 text-uplus-pink text-base"></i>매장 전화</span>
+                    <a href="tel:070-4038-3019" class="text-uplus-pink font-bold hover:underline">070-4038-3019</a>
+                </div>
+                <div class="flex justify-between items-center py-1">
+                    <span class="font-bold text-gray-900 flex items-center"><i class="fa-solid fa-user-tie mr-2 text-uplus-pink text-base"></i>현장 점장</span>
+                    <span class="font-bold">정태웅 점장</span>
+                </div>
+                <div class="flex justify-between items-center py-1">
+                    <span class="font-bold text-gray-900 flex items-center"><i class="fa-solid fa-circle-info mr-2 text-uplus-pink text-base"></i>안심 서비스</span>
+                    <span class="text-xs text-green-700 bg-green-50 px-2 py-0.5 rounded font-bold">개인정보 유출 보장 안심 클린존</span>
+                </div>
+            </div>
+        </section>
+
+        <!-- 7. 우리매장고객등록 단골 멤버십 유입 배너 (가장 중요 및 강조!) -->
+        <section class="py-10 px-5 bg-gradient-to-t from-pink-50 to-white border-t border-pink-100">
+            <div class="bg-white rounded-3xl p-6 border-2 border-uplus-pink shadow-xl relative overflow-hidden">
+                <!-- 빛나는 효과 그래디언트 백그라운드 -->
+                <div class="absolute -top-12 -left-12 w-32 h-32 bg-pink-100 rounded-full blur-2xl opacity-70"></div>
+                
+                <div class="relative z-10 text-center space-y-4">
+                    <div class="flex justify-center items-center space-x-1">
+                        <span class="bg-uplus-pink text-white text-[10px] font-extrabold px-3 py-1 rounded-full uppercase tracking-wider animate-bounce">Exclusive VIP</span>
+                    </div>
+                    
+                    <h3 class="text-xl font-black text-uplus-dark leading-snug">
+                        종로직영점만의 특급 케어!<br>
+                        <span class="text-uplus-pink underline decoration-pink-300 decoration-4">단골 전용 시크릿 패키지</span>
+                    </h3>
+                    
+                    <p class="text-xs text-gray-600 leading-relaxed max-w-sm mx-auto">
+                        한 번 등록으로 끝나는 단골 혜택!<br>
+                        매월 제공되는 필름/케이스 무상 교체 쿠폰과 가족 동반 특별 단말기 추가 추가할인 패키지를 누구보다 먼저 문자 쿠폰으로 배송해 드립니다.
+                    </p>
+
+                    <!-- 고객 등록 연동 대형 CTA 버튼 -->
+                    <div class="pt-2">
+                        <a href="https://ucrm.lguplus.co.kr/mbl/v2/rcmd/moveInfo?param=dHczNiYyMDI1MDQwNzEyNTkzMSZRUkNEXw==" target="_blank" class="group relative flex flex-col items-center justify-center bg-gradient-to-r from-uplus-pink via-[#ff229b] to-uplus-magenta text-white py-4.5 px-6 rounded-2xl font-black text-[15px] shadow-lg shadow-uplus-pink/30 hover:shadow-xl hover:shadow-uplus-pink/45 transition-all duration-300 transform active:scale-95">
+                            <span class="absolute inset-0 w-full h-full rounded-2xl bg-white/10 opacity-0 group-hover:opacity-100 transition-opacity"></span>
+                            <div class="flex items-center space-x-2">
+                                <i class="fa-solid fa-heart text-lg animate-pulse"></i>
+                                <span>우리매장 단골등록 하고 비밀혜택 받기</span>
+                                <i class="fa-solid fa-arrow-right text-sm transition-transform group-hover:translate-x-1.5"></i>
+                            </div>
+                            <span class="text-[9px] font-normal text-pink-100 mt-1 opacity-90">(LG유플러스 공식 단골등록 페이지로 연결됩니다)</span>
+                        </a>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- 8. 고객 안심 리뷰 한마디 -->
+        <section class="py-12 px-5 bg-gray-50 border-t border-gray-100">
+            <div class="text-center mb-6">
+                <p class="text-xs font-bold text-uplus-pink mb-1">REAL REVIEWS</p>
+                <h2 class="text-xl font-bold text-uplus-dark">실제 고객님들의 후기</h2>
+            </div>
+
+            <div class="space-y-4">
+                <div class="bg-white p-4 rounded-xl border border-gray-100 shadow-sm">
+                    <div class="flex items-center justify-between mb-2">
+                        <span class="font-bold text-xs">김*수 고객님</span>
+                        <div class="text-yellow-400 text-xs">
+                            <i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i>
+                        </div>
+                    </div>
+                    <p class="text-xs text-gray-600 leading-relaxed">"다른 곳에서 가족 결합 할인이 복잡해서 포기하고 있었는데 점장님이 직접 화이트보드에 그리시며 깔끔하게 묶어주셨습니다. 월 통신비 대폭 아꼈네요!"</p>
+                </div>
+
+                <div class="bg-white p-4 rounded-xl border border-gray-100 shadow-sm">
+                    <div class="flex items-center justify-between mb-2">
+                        <span class="font-bold text-xs">이*은 고객님</span>
+                        <div class="text-yellow-400 text-xs">
+                            <i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i>
+                        </div>
+                    </div>
+                    <p class="text-xs text-gray-600 leading-relaxed">"기기 변경하면서 쓰던 폰 보상도 당일 바로 현금 입금 받았어요. 정태웅 점장님이 사은품도 가득 챙겨 주셔서 대접받는 기분이었습니다."</p>
+                </div>
+            </div>
+        </section>
+
+        <!-- 푸터 -->
+        <footer class="bg-gray-900 text-gray-400 text-center py-10 px-5 border-t border-gray-800 text-xs space-y-2">
+            <p class="font-bold text-gray-300 text-sm">LGU+ 서울 종로직영점</p>
+            <p>매장 주소: 서울특별시 종로구 종로 117-1 1층 LGU+</p>
+            <p>대표 상담전화: <a href="tel:070-4038-3019" class="hover:underline text-white font-bold">070-4038-3019</a> | 대표 책임자: 정태웅 점장</p>
+            <p class="text-[10px] text-gray-600 pt-4 border-t border-gray-800/80 mt-4">© 2026 LG Uplus Corp. All rights reserved. 본 페이지는 엘지유플러스 종로직영점의 전용 온라인 안내관입니다.</p>
+        </footer>
+
+    </main>
+
+    <!-- 9. 하단 모바일 고정 탭바 (개편: 전화걸기 / 카카오톡 / 네이버톡톡 / 길찾기) -->
+    <div class="fixed bottom-0 left-0 right-0 z-50 bg-white border-t border-gray-100 shadow-[0_-4px_12px_rgba(0,0,0,0.08)]">
+        <div class="max-w-md mx-auto grid grid-cols-4 text-center">
+            
+            <!-- 매장전화 연결 -->
+            <a href="tel:070-4038-3019" class="py-2.5 flex flex-col items-center justify-center text-gray-600 hover:text-uplus-pink transition-colors active:bg-gray-50 border-r border-gray-50">
+                <i class="fa-solid fa-phone text-base mb-0.5 text-uplus-pink"></i>
+                <span class="text-[9px] font-bold">매장 전화</span>
+            </a>
+
+            <!-- 카카오톡 실시간 상담 -->
+            <a href="https://open.kakao.com/o/poRIfQwi" target="_blank" class="py-2.5 flex flex-col items-center justify-center text-gray-700 hover:text-[#3A1D1D] bg-[#FEE500]/10 hover:bg-[#FEE500]/25 transition-colors active:scale-98 border-r border-gray-50">
+                <i class="fa-solid fa-comment text-base mb-0.5 text-[#3A1D1D]"></i>
+                <span class="text-[9px] font-black text-[#3A1D1D]">카카오 상담</span>
+            </a>
+
+            <!-- 네이버 톡톡 실시간 상담 -->
+            <a href="https://talk.naver.com/profile/wc053a" target="_blank" class="py-2.5 flex flex-col items-center justify-center text-gray-700 hover:text-[#03C75A] bg-[#03C75A]/10 hover:bg-[#03C75A]/25 transition-colors active:scale-98 border-r border-gray-50">
+                <i class="fa-solid fa-comments text-base mb-0.5 text-[#03C75A]"></i>
+                <span class="text-[9px] font-black text-[#03C75A]">네이버 톡톡</span>
+            </a>
+
+            <!-- 길찾기 연결 -->
+            <a href="#location-sec" class="py-2.5 flex flex-col items-center justify-center text-gray-600 hover:text-uplus-pink transition-colors active:bg-gray-50">
+                <i class="fa-solid fa-map-location-dot text-base mb-0.5 text-gray-600"></i>
+                <span class="text-[9px] font-bold">오시는 길</span>
+            </a>
+
+        </div>
+    </div>
+
+</body>
+</html>
